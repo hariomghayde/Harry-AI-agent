@@ -1,0 +1,6 @@
+{
+  "name": "Hari Agent AI - Mail, Call & WhatsApp Agent",
+  "description": "Multi-channel AI Agent Assistant for managing Email drafts, interactive Voice Calls, and WhatsApp conversations with Gemini intelligence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
